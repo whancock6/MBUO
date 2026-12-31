@@ -1,5 +1,5 @@
-title: Read The Docs Jekyll Theme
-description: Port of the Read the Docs theme to Jekyll to use with GitHub Pages.
+title: Merit Badge University Online
+description: Prototype Merit Badge encyclopedia.
 exclude:
   - tests/
 plugins:
@@ -13,11 +13,11 @@ destination: ./_site
 remote_theme: "./"
 
 # Theme settings
-site_author: Carlos Pereira Atencio
+site_author: William Hancock
 # lang: en
 # locale: en_US
-repo_url: 'https://github.com/carlosperate/jekyll-theme-rtd'
-# edit_on_github: true
+repo_url: 'https://github.com/whancock6/MBUO'
+edit_on_github: False
 # github_branch: main
 # logo: docs/assets/img/jekyll-rtd-logo-250px.jpg
 # favicon: docs/assets/img/favicon/favicon.ico
